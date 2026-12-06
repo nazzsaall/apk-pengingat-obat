@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.uasnazwapm.ui.auth.LoginFragment"
+        android:label="@string/btn_login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.uasnazwapm.ui.auth.RegisterFragment"
+        android:label="@string/btn_register"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_register_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.uasnazwapm.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_medicineForm"
+            app:destination="@id/medicineFormFragment" />
+        <action
+            android:id="@+id/action_home_to_medicineDetail"
+            app:destination="@id/medicineDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/medicineListFragment"
+        android:name="com.example.uasnazwapm.ui.medicine.MedicineListFragment"
+        android:label="@string/nav_medicines"
+        tools:layout="@layout/fragment_medicine_list">
+        <action
+            android:id="@+id/action_medicineList_to_medicineForm"
+            app:destination="@id/medicineFormFragment" />
+        <action
+            android:id="@+id/action_medicineList_to_medicineDetail"
+            app:destination="@id/medicineDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/medicineFormFragment"
+        android:name="com.example.uasnazwapm.ui.medicine.MedicineFormFragment"
+        android:label="@string/medicine_form_add_title"
+        tools:layout="@layout/fragment_medicine_form" />
+
+    <fragment
+        android:id="@+id/medicineDetailFragment"
+        android:name="com.example.uasnazwapm.ui.medicine.MedicineDetailFragment"
+        android:label="@string/medicine_detail_title"
+        tools:layout="@layout/fragment_medicine_detail">
+        <action
+            android:id="@+id/action_medicineDetail_to_medicineForm"
+            app:destination="@id/medicineFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.uasnazwapm.ui.history.HistoryFragment"
+        android:label="@string/nav_history"
+        tools:layout="@layout/fragment_history" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.uasnazwapm.ui.profile.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
