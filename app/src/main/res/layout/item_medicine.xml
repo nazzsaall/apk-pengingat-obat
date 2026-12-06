@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardMedicineItem"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/pastel_surface_container_lowest"
+    app:cardCornerRadius="22dp"
+    app:cardElevation="4dp"
+    app:strokeColor="@color/pastel_outline_variant"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <FrameLayout
+            android:id="@+id/flMedIcon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_icon_circle_lavender"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/cd_medicine_icon"
+                android:src="@drawable/ic_medication"
+                app:tint="@color/pastel_primary" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvMedName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/plus_jakarta_sans_bold"
+            android:maxLines="1"
+            android:textColor="@color/pastel_on_surface"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@id/tvStockBadge"
+            app:layout_constraintStart_toEndOf="@id/flMedIcon"
+            app:layout_constraintTop_toTopOf="@id/flMedIcon" />
+
+        <TextView
+            android:id="@+id/tvStockBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_social_circle"
+            android:fontFamily="@font/plus_jakarta_sans_semibold"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:textSize="11sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvMedName" />
+
+        <TextView
+            android:id="@+id/tvMedCategoryForm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            android:textColor="@color/pastel_primary"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/flMedIcon"
+            app:layout_constraintTop_toBottomOf="@id/tvMedName" />
+
+        <TextView
+            android:id="@+id/tvMedDosageFreq"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/plus_jakarta_sans_regular"
+            android:textColor="@color/pastel_on_surface_variant"
+            android:textSize="13sp"
+            app:layout_constraintEnd_toStartOf="@id/btnQuickTake"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/flMedIcon" />
+
+        <TextView
+            android:id="@+id/tvReminderInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:drawablePadding="6dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            android:gravity="center_vertical"
+            android:textColor="@color/pastel_on_surface_variant"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_schedule"
+            app:drawableTint="@color/pastel_secondary"
+            app:layout_constraintEnd_toStartOf="@id/btnQuickTake"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvMedDosageFreq" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnQuickTake"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:fontFamily="@font/plus_jakarta_sans_semibold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="@string/home_btn_take_now"
+            android:textAllCaps="false"
+            android:textColor="@color/pastel_on_primary_container"
+            android:textSize="12sp"
+            app:backgroundTint="@color/pastel_primary_container"
+            app:cornerRadius="20dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/flMedIcon" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
