@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Obatku</string>
+    <string name="app_tagline">Pengingat Jadwal &amp; Manajemen Stok Obat Pribadi</string>
+
+    <!-- Navigasi Bawah (4 Tab) -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_medicines">Obat</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Autentikasi (Kerangka Layar Welcome, Login & Registrasi) -->
+    <string name="welcome_title">Selamat Datang =)</string>
+    <string name="welcome_subtitle">Hai! Kami siap membantu Anda memantau jadwal minum obat &amp; stok harian.\nPilih Masuk atau Buat Akun.</string>
+    <string name="welcome_btn_create_account">Buat Akun</string>
+    <string name="welcome_btn_login">Masuk</string>
+
+    <string name="login_title">Selamat Datang Kembali</string>
+    <string name="login_subtitle">Siap menjaga jadwal minum obat Anda?\nPantau kesehatan Anda di sini.</string>
+    <string name="register_title">Buat Akun Baru</string>
+    <string name="register_subtitle">Kami siap membantu Anda mengatur pengingat &amp; stok obat pribadi.</string>
+    <string name="hint_full_name">Masukkan nama lengkap</string>
+    <string name="hint_email">Masukkan email</string>
+    <string name="hint_password">Masukkan kata sandi</string>
+    <string name="hint_confirm_password">Konfirmasi kata sandi</string>
+    <string name="btn_back">Kembali</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Mulai Sekarang</string>
+    <string name="label_remember_me">Ingat saya</string>
+    <string name="label_forgot_password">Lupa kata sandi?</string>
+    <string name="label_sign_in_with">Masuk dengan</string>
+    <string name="label_sign_up_with">Daftar dengan</string>
+    <string name="prompt_no_account">Belum punya akun? Daftar</string>
+    <string name="prompt_has_account">Sudah punya akun? Masuk</string>
+    <string name="auth_loading_login">Sedang masuk…</string>
+    <string name="auth_loading_register">Mendaftarkan akun…</string>
+    <string name="cd_back_button">Tombol kembali</string>
+    <string name="cd_welcome_illustration">Ilustrasi pengingat minum obat Obatku</string>
+    <string name="cd_social_facebook">Masuk dengan Facebook</string>
+    <string name="cd_social_google">Masuk dengan Google</string>
+    <string name="cd_social_apple">Masuk dengan Apple</string>
+
+    <!-- Pesan Validasi & Error Autentikasi -->
+    <string name="error_name_empty">Nama lengkap wajib diisi.</string>
+    <string name="error_email_empty">Email tidak boleh kosong.</string>
+    <string name="error_email_invalid">Format email tidak valid.</string>
+    <string name="error_password_empty">Kata sandi tidak boleh kosong.</string>
+    <string name="error_password_too_short">Kata sandi minimal 6 karakter.</string>
+    <string name="error_confirm_password_empty">Konfirmasi kata sandi wajib diisi.</string>
+    <string name="error_password_mismatch">Konfirmasi kata sandi tidak sama.</string>
+    <string name="error_email_already_registered">Email ini sudah terdaftar. Gunakan email lain atau silakan masuk.</string>
+    <string name="error_invalid_credentials">Email atau kata sandi salah. Periksa kembali data Anda.</string>
+    <string name="error_too_many_requests">Terlalu banyak percobaan gagal. Silakan tunggu beberapa saat.</string>
+    <string name="error_user_disabled">Akun ini sedang dinonaktifkan.</string>
+    <string name="error_no_internet">Tidak ada koneksi internet. Periksa jaringan Anda lalu coba lagi.</string>
+    <string name="error_auth_general">Terjadi kesalahan saat memproses autentikasi. Silakan coba lagi.</string>
+
+    <!-- Dialog Konfirmasi Logout -->
+    <string name="logout_dialog_title">Keluar dari Akun?</string>
+    <string name="logout_dialog_message">Anda yakin ingin keluar dari sesi akun Obatku saat ini?</string>
+    <string name="logout_dialog_confirm">Ya, Keluar</string>
+    <string name="btn_cancel">Batal</string>
+
+    <!-- Layar Beranda -->
+    <string name="home_greeting_default">Halo, Pengguna Obatku</string>
+    <string name="home_greeting_user">Halo, %1$s</string>
+    <string name="home_greeting_subtitle">Pantau jadwal minum obat dan ketersediaan stok Anda hari ini.</string>
+    <string name="home_section_today_schedule">Jadwal Hari Ini</string>
+    <string name="home_section_alerts">Peringatan Stok &amp; Kedaluwarsa</string>
+    <string name="home_empty_schedule_title">Belum ada jadwal hari ini</string>
+    <string name="home_empty_schedule_desc">Tambahkan obat dan atur jadwal minumnya agar pengingat muncul di sini.</string>
+    <string name="home_btn_add_medicine">Tambah Obat</string>
+    <string name="home_alert_safe_title">Semua stok aman</string>
+    <string name="home_alert_safe_desc">Belum ada obat yang menipis atau mendekati tanggal kedaluwarsa.</string>
+
+    <!-- Layar Daftar Obat -->
+    <string name="medicines_title">Daftar Obat</string>
+    <string name="medicines_subtitle">Kelola stok, dosis, dan masa kedaluwarsa obat pribadi Anda.</string>
+    <string name="medicines_empty_title">Belum ada data obat</string>
+    <string name="medicines_empty_desc">Mulai catat obat yang Anda konsumsi agar stok dan kedaluwarsanya selalu terpantau.</string>
+
+    <!-- Layar Riwayat -->
+    <string name="history_title">Riwayat Minum Obat</string>
+    <string name="history_subtitle">Catatan kepatuhan konsumsi obat harian Anda.</string>
+    <string name="history_empty_title">Belum ada riwayat konsumsi</string>
+    <string name="history_empty_desc">Riwayat akan tercatat otomatis saat Anda menandai jadwal obat sudah diminum atau dilewati.</string>
+
+    <!-- Layar Profil -->
+    <string name="profile_title">Profil Pengguna</string>
+    <string name="profile_subtitle">Informasi akun dan pengaturan sesi aplikasi.</string>
+    <string name="profile_account_card_title">Informasi Akun</string>
+    <string name="profile_label_name">Nama Pengguna</string>
+    <string name="profile_label_email">Email Terdaftar</string>
+    <string name="profile_default_name">Pengguna Obatku</string>
+    <string name="profile_default_email">Belum masuk akun</string>
+    <string name="profile_btn_logout">Keluar dari Akun</string>
+    <string name="profile_app_version">Versi Aplikasi 1.0</string>
+
+    <!-- State Umum (Loading, Empty, Error) -->
+    <string name="state_loading_message">Memuat data…</string>
+    <string name="state_error_title">Terjadi kesalahan</string>
+    <string name="state_error_message">Data gagal dimuat. Silakan coba beberapa saat lagi.</string>
+    <string name="btn_retry">Coba Lagi</string>
+
+    <!-- Kategori & Bentuk Obat (Untuk Struktur Model Data) -->
+    <string name="category_general">Umum</string>
+    <string name="category_antibiotic">Antibiotik</string>
+    <string name="category_vitamin">Vitamin &amp; Suplemen</string>
+    <string name="category_chronic">Penyakit Kronis</string>
+    <string name="category_pain_relief">Pereda Nyeri &amp; Demam</string>
+    <string name="category_allergy">Alergi</string>
+
+    <string name="form_tablet">Tablet</string>
+    <string name="form_capsule">Kapsul</string>
+    <string name="form_syrup">Sirup</string>
+    <string name="form_drops">Obat Tetes</string>
+    <string name="form_ointment">Salep / Krim</string>
+    <string name="form_inhaler">Inhaler</string>
+
+    <string name="status_taken">Sudah Diminum</string>
+    <string name="status_skipped">Dilewati</string>
+    <string name="status_missed">Terlewat</string>
+
+    <!-- Aksesibilitas / Content Description -->
+    <string name="cd_app_logo">Ikon aplikasi Obatku</string>
+    <string name="cd_empty_state">Ilustrasi data kosong</string>
+    <string name="cd_error_state">Ilustrasi terjadi kesalahan</string>
+    <string name="cd_profile_avatar">Ikon profil pengguna</string>
+    <string name="cd_alert_icon">Ikon peringatan stok dan kedaluwarsa</string>
+    <string name="cd_schedule_icon">Ikon jadwal minum obat</string>
+    <string name="cd_medicine_icon">Ikon item obat</string>
+    <string name="cd_delete_icon">Ikon hapus obat</string>
+    <string name="cd_edit_icon">Ikon ubah obat</string>
+
+    <!-- Pencarian, Filter & Daftar Obat -->
+    <string name="search_medicine_hint">Cari nama obat, dosis, atau catatan…</string>
+    <string name="filter_all">Semua</string>
+    <string name="medicines_search_empty_title">Obat tidak ditemukan</string>
+    <string name="medicines_search_empty_desc">Coba kata kunci lain atau pilih kategori "Semua" untuk melihat daftar obat Anda.</string>
+    <string name="medicine_stock_format">Stok: %1$d</string>
+    <string name="medicine_stock_badge_safe">Stok Aman (%1$d)</string>
+    <string name="medicine_stock_badge_low">Stok Menipis (%1$d)</string>
+    <string name="medicine_stock_badge_empty">Stok Habis (0)</string>
+    <string name="medicine_reminder_badge">Pengingat %1$02d:%2$02d</string>
+    <string name="medicine_reminder_off">Pengingat nonaktif</string>
+    <string name="home_alert_warning_title">%1$d obat perlu perhatian</string>
+    <string name="home_alert_warning_desc">Ada obat dengan stok menipis (≤ 5) atau habis. Periksa daftar obat Anda.</string>
+    <string name="home_btn_take_now">Minum</string>
+
+    <!-- Form Tambah / Ubah Obat -->
+    <string name="medicine_form_add_title">Tambah Obat Baru</string>
+    <string name="medicine_form_edit_title">Ubah Data Obat</string>
+    <string name="medicine_form_subtitle">Lengkapi informasi obat agar jadwal minum dan stok terpantau otomatis.</string>
+    <string name="hint_medicine_name">Nama Obat (cth: Paracetamol 500mg)</string>
+    <string name="hint_medicine_category">Kategori Obat</string>
+    <string name="hint_medicine_form">Bentuk Sediaan</string>
+    <string name="hint_medicine_dosage">Dosis (cth: 1 tablet, 5 ml)</string>
+    <string name="hint_medicine_stock">Jumlah Stok Saat Ini</string>
+    <string name="hint_medicine_frequency">Aturan Minum (cth: 3x sehari sesudah makan)</string>
+    <string name="hint_medicine_notes">Catatan Tambahan (opsional)</string>
+    <string name="label_reminder_section">Pengingat Jadwal Minum Obat</string>
+    <string name="label_enable_reminder">Aktifkan pengingat harian</string>
+    <string name="label_reminder_time_format">Waktu Pengingat: %1$02d:%2$02d</string>
+    <string name="btn_pick_time">Pilih Jam</string>
+    <string name="btn_save_medicine">Simpan Obat</string>
+    <string name="btn_update_medicine">Perbarui Obat</string>
+    <string name="saving_medicine">Menyimpan…</string>
+
+    <!-- Validasi & Pesan CRUD Obat -->
+    <string name="error_medicine_name_empty">Nama obat wajib diisi.</string>
+    <string name="error_medicine_dosage_empty">Dosis obat wajib diisi.</string>
+    <string name="error_medicine_stock_empty">Jumlah stok wajib diisi.</string>
+    <string name="error_medicine_stock_invalid">Stok harus berupa angka 0 atau lebih.</string>
+    <string name="error_medicine_frequency_empty">Aturan minum obat wajib diisi.</string>
+    <string name="error_medicine_save">Gagal menyimpan obat. Periksa koneksi internet Anda.</string>
+    <string name="error_medicine_update">Gagal memperbarui data obat.</string>
+    <string name="error_medicine_delete">Gagal menghapus data obat.</string>
+    <string name="msg_medicine_added">Obat berhasil ditambahkan.</string>
+    <string name="msg_medicine_updated">Data obat berhasil diperbarui.</string>
+    <string name="msg_medicine_deleted">Data obat berhasil dihapus.</string>
+    <string name="msg_intake_taken">Tercatat sudah diminum dan stok diperbarui.</string>
+    <string name="msg_intake_skipped">Tercatat sebagai jadwal dilewati.</string>
+
+    <!-- Halaman Detail Obat -->
+    <string name="medicine_detail_title">Detail Obat</string>
+    <string name="detail_label_category">Kategori</string>
+    <string name="detail_label_form">Bentuk Sediaan</string>
+    <string name="detail_label_dosage">Dosis</string>
+    <string name="detail_label_stock">Sisa Stok</string>
+    <string name="detail_label_frequency">Aturan Minum</string>
+    <string name="detail_label_reminder">Jadwal Pengingat</string>
+    <string name="detail_label_notes">Catatan</string>
+    <string name="detail_no_notes">Tidak ada catatan tambahan.</string>
+    <string name="btn_mark_taken">Tandai Sudah Diminum</string>
+    <string name="btn_mark_skipped">Lewati Jadwal</string>
+    <string name="btn_test_reminder">Uji Notifikasi Pengingat</string>
+    <string name="btn_edit_medicine">Edit Obat</string>
+    <string name="btn_delete_medicine">Hapus Obat</string>
+    <string name="delete_dialog_title">Hapus Data Obat?</string>
+    <string name="delete_dialog_message">Anda yakin ingin menghapus \"%1$s\" dari daftar obat Anda?</string>
+    <string name="delete_dialog_confirm">Ya, Hapus</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_channel_reminder_name">Pengingat Minum Obat</string>
+    <string name="notif_channel_reminder_desc">Notifikasi jadwal konsumsi obat harian dari Obatku.</string>
+    <string name="notif_channel_stock_name">Peringatan Stok Obat</string>
+    <string name="notif_channel_stock_desc">Peringatan saat stok obat menipis atau habis.</string>
+    <string name="notif_reminder_title">Waktunya Minum %1$s</string>
+    <string name="notif_reminder_body">Dosis: %1$s. Jangan lupa catat setelah diminum di Obatku.</string>
+    <string name="notif_low_stock_title">Stok %1$s Menipis</string>
+    <string name="notif_low_stock_body">Sisa stok tinggal %1$d. Segera siapkan persediaan obat Anda.</string>
+    <string name="notif_empty_stock_body">Stok obat sudah habis (0). Segera isi ulang persediaan Anda.</string>
+    <string name="msg_notif_permission_denied">Izin notifikasi ditolak. Pengingat tetap tersimpan tanpa notifikasi sistem.</string>
+    <string name="msg_notif_test_sent">Notifikasi pengingat dikirim.</string>
+    <string name="notif_action_snooze">Tunda 10 Menit</string>
+    <string name="notif_action_dismiss">Tutup</string>
+    <string name="msg_exact_alarm_prompt">Aktifkan izin Alarm &amp; Pengingat agar notifikasi berbunyi tepat waktu.</string>
+    <string name="action_enable_alarm">Aktifkan</string>
+
+    <!-- Unduh Laporan PDF -->
+    <string name="btn_download_report">Unduh Laporan (PDF)</string>
+    <string name="downloading_report">Membuat laporan PDF…</string>
+    <string name="msg_report_empty">Belum ada data obat atau riwayat untuk diunduh.</string>
+    <string name="msg_report_saved">Laporan tersimpan di Downloads: %1$s</string>
+    <string name="msg_report_failed">Gagal membuat laporan PDF. Silakan coba lagi.</string>
+    <string name="action_open_pdf">Buka</string>
+    <string name="msg_no_pdf_viewer">File tersimpan, tetapi tidak ada aplikasi pembaca PDF di perangkat.</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet Pastel Ungu-Pink Modern Obatku (Light Mode) -->
+    <!-- Ungu Pastel (Primary) -->
+    <color name="pastel_primary">#8E6CEF</color>
+    <color name="pastel_on_primary">#FFFFFF</color>
+    <color name="pastel_primary_container">#F1EAFF</color>
+    <color name="pastel_on_primary_container">#3B2373</color>
+
+    <!-- Pink Pastel (Secondary) -->
+    <color name="pastel_secondary">#E87CA3</color>
+    <color name="pastel_on_secondary">#FFFFFF</color>
+    <color name="pastel_secondary_container">#FCE8F0</color>
+    <color name="pastel_on_secondary_container">#5E2039</color>
+
+    <!-- Orchid Lembut (Tertiary) -->
+    <color name="pastel_tertiary">#B983B8</color>
+    <color name="pastel_on_tertiary">#FFFFFF</color>
+    <color name="pastel_tertiary_container">#F6EBF7</color>
+    <color name="pastel_on_tertiary_container">#49244A</color>
+
+    <!-- Token Gradasi & Aksen Referensi Desain -->
+    <color name="pastel_gradient_pink_top">#FFD6E4</color>
+    <color name="pastel_gradient_peach_mid">#FFE3DC</color>
+    <color name="pastel_gradient_lavender_bottom">#DFCEFD</color>
+    <color name="pastel_button_start">#F7A8C8</color>
+    <color name="pastel_button_center">#DAAAF7</color>
+    <color name="pastel_button_end">#B997F8</color>
+    <color name="pastel_input_bg">#FFFFFF</color>
+    <color name="pastel_input_bg_subtle">#FAF8FC</color>
+    <color name="pastel_input_stroke">#E4DFEC</color>
+    <color name="pastel_hint_text">#94A3B8</color>
+    <color name="pastel_divider">#E8E3F0</color>
+    <color name="pastel_wave_stroke">#75FFFFFF</color>
+
+    <!-- Latar belakang & permukaan -->
+    <color name="pastel_background">#FDF8FB</color>
+    <color name="pastel_on_background">#1E293B</color>
+    <color name="pastel_surface">#FDF8FB</color>
+    <color name="pastel_on_surface">#1E293B</color>
+    <color name="pastel_surface_container_lowest">#FFFFFF</color>
+    <color name="pastel_surface_container_low">#FBF5FA</color>
+    <color name="pastel_surface_container">#F5EDF7</color>
+    <color name="pastel_surface_container_high">#EFE4F3</color>
+    <color name="pastel_surface_variant">#F3ECF6</color>
+    <color name="pastel_on_surface_variant">#64748B</color>
+    <color name="pastel_outline">#E2DCEB</color>
+    <color name="pastel_outline_variant">#EFE9F5</color>
+
+    <!-- Warna Status Semantik (Pastel Kontras) -->
+    <color name="pastel_error">#C94A6A</color>
+    <color name="pastel_on_error">#FFFFFF</color>
+    <color name="pastel_error_container">#FCE4EC</color>
+    <color name="pastel_on_error_container">#6B1D33</color>
+
+    <color name="status_safe_bg">#DFF5EE</color>
+    <color name="status_safe_text">#1D6A54</color>
+    <color name="status_warning_bg">#FCEFD8</color>
+    <color name="status_warning_text">#9A5A12</color>
+    <color name="status_danger_bg">#FCE4EC</color>
+    <color name="status_danger_text">#9B2444</color>
+</resources>

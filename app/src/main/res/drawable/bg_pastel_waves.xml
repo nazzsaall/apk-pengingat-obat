@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="260dp"
+    android:viewportWidth="360"
+    android:viewportHeight="260">
+
+    <!-- Pola garis lengkung konsentris halus seperti pada bagian atas referensi desain -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,-10 C60,75 240,85 400,-20"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,4 C60,89 240,99 400,-6"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,18 C60,103 240,113 400,8"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,32 C60,117 240,127 400,22"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,46 C60,131 240,141 400,36"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,60 C60,145 240,155 400,50"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,74 C60,159 240,169 400,64"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,88 C60,173 240,183 400,78"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,102 C60,187 240,197 400,92"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,116 C60,201 240,211 400,106"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,130 C60,215 240,225 400,120"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-40,144 C60,229 240,239 400,134"
+        android:strokeWidth="1.1"
+        android:strokeColor="@color/pastel_wave_stroke" />
+</vector>

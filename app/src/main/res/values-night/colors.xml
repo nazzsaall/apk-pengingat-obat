@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet Pastel Ungu-Pink Obatku (Dark Mode) -->
+    <color name="pastel_primary">#C4B0FF</color>
+    <color name="pastel_on_primary">#281459</color>
+    <color name="pastel_primary_container">#3F2B78</color>
+    <color name="pastel_on_primary_container">#EFE8FF</color>
+
+    <color name="pastel_secondary">#F5A6C5</color>
+    <color name="pastel_on_secondary">#4D152C</color>
+    <color name="pastel_secondary_container">#692743</color>
+    <color name="pastel_on_secondary_container">#FCE8F0</color>
+
+    <color name="pastel_tertiary">#DDB5DD</color>
+    <color name="pastel_on_tertiary">#3C1D3E</color>
+    <color name="pastel_tertiary_container">#533256</color>
+    <color name="pastel_on_tertiary_container">#F6EBF7</color>
+
+    <!-- Token Gradasi & Aksen (Dark Mode) -->
+    <color name="pastel_gradient_pink_top">#4A283A</color>
+    <color name="pastel_gradient_peach_mid">#3F273B</color>
+    <color name="pastel_gradient_lavender_bottom">#2E234A</color>
+    <color name="pastel_button_start">#D97BA2</color>
+    <color name="pastel_button_center">#B583E6</color>
+    <color name="pastel_button_end">#8D6EE8</color>
+    <color name="pastel_input_bg">#1D1A29</color>
+    <color name="pastel_input_bg_subtle">#252134</color>
+    <color name="pastel_input_stroke">#3B3452</color>
+    <color name="pastel_hint_text">#9C94B0</color>
+    <color name="pastel_divider">#342E47</color>
+    <color name="pastel_wave_stroke">#20FFFFFF</color>
+
+    <color name="pastel_background">#14111D</color>
+    <color name="pastel_on_background">#F4EFFA</color>
+    <color name="pastel_surface">#14111D</color>
+    <color name="pastel_on_surface">#F4EFFA</color>
+    <color name="pastel_surface_container_lowest">#1C1829</color>
+    <color name="pastel_surface_container_low">#221E31</color>
+    <color name="pastel_surface_container">#29243B</color>
+    <color name="pastel_surface_container_high">#322C47</color>
+    <color name="pastel_surface_variant">#2F2943</color>
+    <color name="pastel_on_surface_variant">#BEB5D1</color>
+    <color name="pastel_outline">#4A4263</color>
+    <color name="pastel_outline_variant">#36304A</color>
+
+    <color name="pastel_error">#F49AB1</color>
+    <color name="pastel_on_error">#5C1428</color>
+    <color name="pastel_error_container">#6E2036</color>
+    <color name="pastel_on_error_container">#FCE4EC</color>
+
+    <color name="status_safe_bg">#1D4439</color>
+    <color name="status_safe_text">#9CE0CB</color>
+    <color name="status_warning_bg">#4D3718</color>
+    <color name="status_warning_text">#F6CE94</color>
+    <color name="status_danger_bg">#572030</color>
+    <color name="status_danger_text">#F8B4C6</color>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.UasnazwaPm" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pastel_primary</item>
+        <item name="colorOnPrimary">@color/pastel_on_primary</item>
+        <item name="colorPrimaryContainer">@color/pastel_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/pastel_on_primary_container</item>
+
+        <item name="colorSecondary">@color/pastel_secondary</item>
+        <item name="colorOnSecondary">@color/pastel_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/pastel_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/pastel_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/pastel_tertiary</item>
+        <item name="colorOnTertiary">@color/pastel_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/pastel_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/pastel_on_tertiary_container</item>
+
+        <item name="android:colorBackground">@color/pastel_background</item>
+        <item name="colorOnBackground">@color/pastel_on_background</item>
+        <item name="colorSurface">@color/pastel_surface</item>
+        <item name="colorOnSurface">@color/pastel_on_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/pastel_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/pastel_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/pastel_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/pastel_surface_container_high</item>
+        <item name="colorSurfaceVariant">@color/pastel_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/pastel_on_surface_variant</item>
+        <item name="colorOutline">@color/pastel_outline</item>
+        <item name="colorOutlineVariant">@color/pastel_outline_variant</item>
+
+        <item name="colorError">@color/pastel_error</item>
+        <item name="colorOnError">@color/pastel_on_error</item>
+        <item name="colorErrorContainer">@color/pastel_error_container</item>
+        <item name="colorOnErrorContainer">@color/pastel_on_error_container</item>
+
+        <!-- Tipografi Modern Global: Plus Jakarta Sans -->
+        <item name="android:fontFamily">@font/font_plus_jakarta_sans</item>
+        <item name="fontFamily">@font/font_plus_jakarta_sans</item>
+
+        <item name="materialCardViewStyle">@style/Widget.Obatku.CardView</item>
+    </style>
+</resources>
