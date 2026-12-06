@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "654011212859",
+    "project_id": "apk-pengingat-obat",
+    "storage_bucket": "apk-pengingat-obat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:654011212859:android:795eca1e3d33d01e56a81e",
+        "android_client_info": {
+          "package_name": "com.example.projectuasnazwa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZjlikwP7-KY0JU95UxyO68LIlW0DF2fw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:654011212859:android:09c5fe43ae7bc8f556a81e",
+        "android_client_info": {
+          "package_name": "com.uasnazwapm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZjlikwP7-KY0JU95UxyO68LIlW0DF2fw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,27 @@
+# Gradle & Build outputs
+*.iml
+.gradle/
+**/build/
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Local & IDE configuration
+local.properties
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+Thumbs.db
+
+# Release signing & sensitive keys
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
